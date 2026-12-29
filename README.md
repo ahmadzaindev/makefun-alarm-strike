@@ -1,8 +1,8 @@
 # makefun-alarm-strike
 
-![make.fun competition](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263.svg)
-![rank](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/ahmadzaindev/makefun-alarm-strike/rank.svg)
-![reward](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/ahmadzaindev/makefun-alarm-strike/reward.svg)
+[![make.fun](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263.svg)](https://make.fun/c/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
+[![rank](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/ahmadzaindev/makefun-alarm-strike/rank.svg)](https://make.fun/c/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
+[![reward](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/ahmadzaindev/makefun-alarm-strike/reward.svg)](https://make.fun/c/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
 
 A stdlib-only Python program that scores five one-sentence excuses in the alarm clock's own voice — specific everyday detail, escalation, and a punchline in the final words — then writes the winner to entry.txt.
 
